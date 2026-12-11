@@ -19,13 +19,13 @@ I am developing my analytical skills through hands-on projects, interactive dash
 - Business Intelligence
 - HR Metrics & Workforce Analytics
 - Data Visualization & Storytelling
-- 
-## 📊 Portfolio Projects
+
+  ## 📊 Portfolio Projects
 - Sales Performance Dashboard
 - Automobile Sales Analysis
 - e-Mart Employee Pulse Survey
 - HR Analytics & Reporting
-- 
+  
 ## 🎯 Career Interests
 - Data Analyst
 - HR Analyst
