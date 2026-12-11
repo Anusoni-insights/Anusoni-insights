@@ -11,7 +11,6 @@ I am developing my analytical skills through hands-on projects, interactive dash
 ![DAX](https://img.shields.io/badge/DAX-00599C?style=for-the-badge)
 
 ## 📊 Core Competencies
-
 - Data Analysis & Interpretation
 - Data Cleaning & Transformation
 - Interactive Dashboard Development
@@ -20,7 +19,7 @@ I am developing my analytical skills through hands-on projects, interactive dash
 - HR Metrics & Workforce Analytics
 - Data Visualization & Storytelling
 
-  ## 📊 Portfolio Projects
+## 📊 Portfolio Projects
 - Sales Performance Dashboard
 - Automobile Sales Analysis
 - e-Mart Employee Pulse Survey
